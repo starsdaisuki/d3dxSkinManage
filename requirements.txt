@@ -19,5 +19,5 @@ requests==2.31.0
 setuptools==69.0.3
 ttkbootstrap==1.10.1
 typex==0.3.0
-urllib3==2.1.0
+urllib3==2.6.3
 windnd==1.0.7
